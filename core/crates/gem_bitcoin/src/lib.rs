@@ -17,6 +17,9 @@ pub mod rpc;
 #[cfg(feature = "signer")]
 pub mod signer;
 
+#[cfg(feature = "signer")]
+pub mod sweep;
+
 #[cfg(any(test, debug_assertions))]
 pub mod testkit;
 
